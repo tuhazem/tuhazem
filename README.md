@@ -1,5 +1,5 @@
 # Hi there, I'm Hazem Mohamed Abdalla! 👋
-### Backend .NET Developer & Systems Architect | Information IT Specialist
+### Full-Stack .NET Developer & Systems Architect | Information IT Specialist
 
 Backend Engineer driven by structural quality, clean code, and database safety. I specialize in building high-performance, secure transactional systems in the **.NET Ecosystem** utilizing Clean Architecture, SOLID principles, and CQRS patterns.
 
