@@ -5,8 +5,8 @@
 
 <p align="center">
   <a href="https://hazem-dev-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Live_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/hazem-mohamed-abdalla/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:hazem.mohamed.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/hazem-mohamed-2a4a18362/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:hazemamer221@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/tuhazem"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
@@ -120,8 +120,8 @@ I am a **Backend Engineer & Systems Architect** specializing in the **.NET ecosy
 ## 📬 Connect With Me
 
 * 🌐 **Portfolio**: [hazem-dev-portfolio.vercel.app](https://hazem-dev-portfolio.vercel.app/)
-* 💼 **LinkedIn**: [linkedin.com/in/hazem-mohamed-abdalla](https://www.linkedin.com/in/hazem-mohamed-abdalla/)
-* 📧 **Email**: [hazem.mohamed.dev@gmail.com](mailto:hazem.mohamed.dev@gmail.com)
+* 💼 **LinkedIn**: [(https://www.linkedin.com/in/hazem-mohamed-2a4a18362/)](https://www.linkedin.com/in/hazem-mohamed-2a4a18362/)
+* 📧 **Email**: [hazemamer221@gmail.com](mailto:hazemamer221@gmail.com)
 * 🐙 **GitHub**: [@tuhazem](https://github.com/tuhazem)
 
 <div align="center">
